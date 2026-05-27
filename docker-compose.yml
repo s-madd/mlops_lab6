@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  # Наш сервис с FastAPI
+  web:
+    build: .
+    ports:
+      - "8005:8005"
+    environment:
+      # Передаем адрес подключения к PostgreSQL. Формат: postgres://логин:пароль@имя_сервиса:порт/имя_бд
+      - DATABASE_URL=postgresql://postgres_user:secret_pass@db:5432/car_db
+    depends_on:
+      - db
+
+  # Сервис официального образа базы данных PostgreSQL
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER=postgres_user
+      - POSTGRES_PASSWORD=secret_pass
+      - POSTGRES_DB=car_db
+    ports:
+      - "5432:5432"
+    volumes:
+      # Сохраняем данные БД на жестком диске хоста, чтобы они не пропадали при перезапуске контейнера
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

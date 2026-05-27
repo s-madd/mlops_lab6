@@ -1,0 +1,54 @@
+{
+  "make": "Kia",
+  "model": "Spectra",
+  "year": 2009,
+  "style": "Sedan",
+  "distance": 145000.0,
+  "engine_capacity": 1.6,
+  "fuel_type": "Petrol",
+  "transmission": "Manual"
+}
+
+{
+  "make": "Toyota",
+  "model": "RAV4",
+  "year": 2020,
+  "style": "SUV",
+  "distance": 45000.0,
+  "engine_capacity": 2.5,
+  "fuel_type": "Petrol",
+  "transmission": "Automatic"
+}
+
+{
+  "make": "BMW",
+  "model": "X5",
+  "year": 2015,
+  "style": "SUV",
+  "distance": 180000.0,
+  "engine_capacity": 3.0,
+  "fuel_type": "Diesel",
+  "transmission": "Automatic"
+}
+
+{
+  "make": "Hyundai",
+  "model": "Solaris",
+  "year": 2012,
+  "style": "Hatchback",
+  "distance": 210000.0,
+  "engine_capacity": 1.4,
+  "fuel_type": "Petrol",
+  "transmission": "Manual"
+}
+
+{
+  "make": "Kia",
+  "model": "Rio",
+  "year": 2018,
+  "style": "Sedan",
+  "distance": 85000.0,
+  "engine_capacity": 1.6,
+  "fuel_type": "Petrol",
+  "transmission": "Automatic"
+}
